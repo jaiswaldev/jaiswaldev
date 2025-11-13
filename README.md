@@ -4,7 +4,7 @@
 </div>
 
 ## 👨‍💻 About Me  
-**A passionate Data Science Engineer** deeply interested in **Machine Learning** and **MERN Stack Development.**
+**A passionate Data Science Engineer** with deep interest in **Machine Learning** and **MERN Stack Development.**
 
 - 🔭 I’m currently working on: **Fine-tuning TrOCR model to digitalize medical prescriptions + automate add-to-cart for medical e-commerce.**
 - 🌱 I’m learning: **Cloud Technologies and advanced model training.**
