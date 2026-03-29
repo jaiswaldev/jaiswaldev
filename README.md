@@ -6,7 +6,7 @@
 ## 👨‍💻 About Me  
 **A passionate Data Science Engineer** with deep interest in **Machine Learning** and **MERN Stack Development.**
 
-- 🔭 I’m currently working on: **Fine-tuning TrOCR model to digitalize medical prescriptions + automate add-to-cart for medical e-commerce.**
+- 🔭 I’m currently working on: **RAG - Retrieval-Augmented generation Project & Exploring Generative AI.**
 - 🌱 I’m learning: **Cloud Technologies and advanced model training.**
 - 👯 I’m looking to collaborate on: **ML/Data Science projects & scalable multi-model MERN apps.**
 - 🤝 I need help with: **OCR model performance, scalability & dataset discovery.**
